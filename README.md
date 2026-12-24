@@ -4,14 +4,6 @@ A lightweight, college-specific social platform where **students and alumni** ca
 
 ---
 
-## 🚀 Live Demo
-
-> 🔗 **Frontend**: [Vercel Link](#)  
-> 🔗 **Backend API**: [Render/Railway Link](#)  
-> 🔗 **Replit Source**: [Replit Workspace](#)
-
----
-
 ## 📌 Challenge
 Built for the **#CommunityApps** & **#Auth** challenge.
 
@@ -23,15 +15,12 @@ Built for the **#CommunityApps** & **#Auth** challenge.
 
 | Layer     | Tech Used                                 |
 |-----------|--------------------------------------------|
-| Frontend  | **Next.js**, **Tailwind CSS**, Vercel      |
-| Backend   | **Node.js**, **Express.js**, Replit        |
-| Database  | **MongoDB Atlas**                          |
+| Frontend  | **React**, **Tailwind CSS**      |
+| Backend   | **Node.js**, **Express.js**        |
+| Database  | **Drizzle ORM                           **|
 | Auth      | JWT-based Authentication                   |
-| Storage   | Cloudinary / Firebase (for post images)    |
-| Deployment| Vercel (Frontend), Railway/Render (Backend)|
 
 ---
-
 ## ✨ Features
 
 ### ✅ Core Functionality
@@ -142,24 +131,16 @@ Bonus Features	✔️ (Working on jobs/events/chat)
 🙌 Future Scope
 Admin dashboard
 
-Push notifications
-
+Pushnotifications
 Real-time chat via Socket.io
 
 Alumni badges / experience timelines
 
 👨‍💻 Authors
-Built by [Your Name] as part of the #CommunityApps challenge.
+Built by Anurag Kannojiya as part of the #CommunityApps challenge.
 Contributions and forks welcome!
 
 📝 License
 This project is licensed under the MIT License.
 
 
----
-
-Let me know if you'd like:
-- This as a downloadable `.md` file
-- A pre-filled `.env.example` template
-- GitHub project board (kanban setup)
-- Auto-generation of code for Express + Next.js
